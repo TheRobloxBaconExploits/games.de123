@@ -1,6 +1,6 @@
 # GAMES.DE IS BACK
 Direct Link: [games.de](https://derb1.vercel.app)
-<img src="[https://ibb.co/0RszbLQ5]" width="888"/>
+<img src="[https://cdn.discordapp.com/attachments/1327422072024203316/1584237812134449353/IMG_6642.png?ex=6b294bf0&is=6b27fa70&hm=c5f2ff805a3b06bbe6780fac43596c108ad5bd9bf0309819e729f3fe3440152c&]" width="888"/>
 ## Setup Instructions
 1. Inform me that ur using it first of all
 2. Open [Liveweave](https://liveweave.com) (via Google).
