@@ -1,5 +1,5 @@
 # GAMES.DE IS BACK
-test [dont click rn](https://derb1.vercel.app)
+Direct Link: [games.de](https://derb1.vercel.app)
 ## Setup Instructions
 1. Inform me that ur using it first of all
 2. Open [Liveweave](https://liveweave.com) (via Google).
